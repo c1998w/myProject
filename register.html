@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>注册 - 山西农业大学图书馆</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="site-title">山西农业大学图书馆</a>
+      <div class="nav-wrap">
+        <a href="index.html" class="btn">返回首页</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+    <div class="form-box">
+      <h2>用户注册</h2>
+      <div id="register-success" class="form-message form-message--success" style="display: none;" role="alert">
+        注册成功，正在跳转到登录页…
+      </div>
+      <form id="register-form">
+        <div class="form-group">
+          <label for="username">用户名</label>
+          <input type="text" id="username" name="username" required placeholder="请输入用户名">
+        </div>
+        <div class="form-group">
+          <label for="password">密码</label>
+          <input type="password" id="password" name="password" required placeholder="请输入密码">
+        </div>
+        <div class="form-group">
+          <label for="password2">确认密码</label>
+          <input type="password" id="password2" name="password2" required placeholder="请再次输入密码">
+        </div>
+        <button type="submit" class="btn btn-primary">注册</button>
+      </form>
+      <div class="form-links">
+        <a href="login.html">去登录</a>
+        <a href="index.html">返回首页</a>
+      </div>
+    </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">山西农业大学图书馆 &copy; 保留所有权利</div>
+  </footer>
+
+  <script src="js/toast.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
